@@ -63,9 +63,9 @@ Más `try/catch`, `setTimeout(hideSplash, 3000)`, listeners `error`/`unhandledre
 
 Workflow: `.github/workflows/build-apk.yml`.
 
-- `actions/checkout@v4`
-- `actions/setup-node@v4` (Node 22)
-- `actions/setup-java@v4` (Temurin JDK 17)
+- `actions/checkout@v5`
+- `actions/setup-node@v5` (Node 22)
+- `actions/setup-java@v5` (Temurin JDK 21)
 - `android-actions/setup-android@v3`
 - `npm ci`
 - `npx cap sync android`
@@ -89,7 +89,7 @@ En GitHub: **Actions → Build APK → Run workflow**. Descarga el artifact **`a
 
 ## Build local
 
-Requisitos: **Node.js 22+**, **npm**, **JDK 17**, **Android SDK**, Gradle wrapper.
+Requisitos: **Node.js 22+**, **npm**, **JDK 21**, **Android SDK**, Gradle wrapper.
 
 ```bash
 cd draw-ai
