@@ -1,0 +1,38 @@
+# Dependencias
+node_modules/
+
+# Builds Android / Gradle
+android/build/
+android/app/build/
+android/.gradle/
+android/.idea/
+android/*.iml
+android/local.properties
+.gradle/
+build/
+dist/
+
+# Capacitor generados en local (los plugins se resincronizan en CI)
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+android/app/src/main/res/xml/config.xml
+android/capacitor-cordova-android-plugins/
+
+# Salidas
+app-debug.apk
+*.apk
+*.aab
+
+# Logs y sistema
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Android Studio
+*.ap_
+*.apk
+!android/app/build/outputs/**/*.apk

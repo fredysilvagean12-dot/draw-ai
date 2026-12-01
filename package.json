@@ -1,0 +1,22 @@
+{
+  "name": "draw-ai",
+  "version": "1.0.0",
+  "description": "Draw AI - Capacitor Android: Modo Calco AR, Foto a Boceto y Tutor paso a paso con voz en español.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "npx cap sync android",
+    "cap": "cap",
+    "android": "npx cap open android",
+    "sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/splash-screen": "^8.0.0",
+    "@capacitor-community/text-to-speech": "^8.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}
