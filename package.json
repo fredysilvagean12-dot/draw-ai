@@ -1,7 +1,7 @@
 {
   "name": "draw-ai",
   "version": "1.0.0",
-  "description": "Draw AI - Capacitor Android: Modo Calco AR, Foto a Boceto y Tutor paso a paso con voz en español.",
+  "description": "Draw AI - Capacitor Android: Modo Calco AR, Foto a Boceto y Tutor paso a paso con voz en espa\u00f1ol.",
   "private": true,
   "license": "MIT",
   "scripts": {
@@ -18,5 +18,8 @@
   },
   "devDependencies": {
     "@capacitor/cli": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }
