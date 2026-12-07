@@ -1,0 +1,23 @@
+# Changelog — Draw AI
+
+Todas las versiones destacadas de Draw AI se documentan aquí.
+
+## [1.1.0] — 2026-12-07
+
+### Mejoras visuales y de compatibilidad
+
+- **Safe Area / barra de estado**: el diseño CSS respeta los márgenes del sistema mediante `env(safe-area-inset-top)` en el header y `env(safe-area-inset-bottom)` en el contenido, evitando que el scroll, las pestañas o el pie de página invadan la barra de estado (hora, notificaciones, batería) ni los botones de navegación de Android. Se agregó configuración de `StatusBar` en `capacitor.config.json` (color morado `#7C4DFF`, estilo claro, sin superposición).
+- **Rediseño de plantilla SVG "Flor"**: el icono de Flor se reemplazó por un diseño limpio y estético de flor real con pétalos definidos, centro y tallo con hojas, siguiendo el mismo estilo de línea morada (`#7C4DFF`) que Estrella, Corazón y Gato.
+- **Vista previa en el visor**: se añadió `www/assets/preview-chica.jpg` como imagen de vista previa por defecto en el recuadro del visor (`<img id="overlay">` con `object-fit: cover`), reemplazando el estado vacío. Se eliminó la barra inferior oscura con el texto "Toca 'Iniciar cámara'.". El botón morado "Iniciar cámara" permanece totalmente funcional.
+- **Compatibilidad Android 10+**: `minSdkVersion` ajustado de 24 a 29 en `android/variables.gradle`. Los permisos de cámara (`CAMERA`) y el selector de archivos funcionan correctamente desde Android 10 hasta las versiones actuales.
+
+### Compilación en GitHub Actions
+
+- El workflow `.github/workflows/build-apk.yml` ahora genera dos artefactos:
+  - **APK de prueba** (`app-debug.apk`) para instalación directa (`assembleDebug`).
+  - **Android App Bundle** (`app-release.aab`) listo para Google Play Store (`bundleRelease`).
+- Ambos archivos quedan disponibles como **Artifacts descargables** al finalizar con éxito.
+
+### Correcciones
+
+- Se eliminó el texto técnico "(bondedDevices vacío)" de la sección de dispositivos vinculados (mensaje más limpio y amigable).
