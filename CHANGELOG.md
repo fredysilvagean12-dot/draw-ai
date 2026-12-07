@@ -2,6 +2,12 @@
 
 Todas las versiones destacadas de Draw AI se documentan aquí.
 
+## [1.2.3] — 2026-12-07
+
+### Limpieza de interfaz
+
+- **Pie de página simplificado**: se eliminó `"Capacitor"` del texto inferior en `www/index.html` y `android/app/src/main/assets/public/index.html`, dejándolo como `"Draw AI · Android"`.
+
 ## [1.2.2] — 2026-12-07
 
 ### Ajuste visual: plantilla SVG "Flor"
