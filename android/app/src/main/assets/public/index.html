@@ -56,8 +56,9 @@
       <p class="hint">Usa la cámara trasera en tiempo real y superpone una imagen para calcar en papel. Ajusta opacidad, zoom, arrastra la imagen, bloquea la pantalla y enciende la linterna.</p>
 
       <div class="ar-stage" id="arStage">
-        <video id="camera" class="camera" autoplay playsinline muted></video>
-        <img id="overlay" class="overlay" alt="Vista previa del visor" src="assets/preview-chica.jpg" draggable="false" />
+        <video id="camera" class="camera" autoplay playsinline muted style="display: none;"></video>
+        <img id="arPreview" class="ar-preview" src="assets/preview-chica.jpg" alt="Vista previa del visor" draggable="false" />
+        <img id="overlay" class="overlay" alt="Imagen superpuesta para calcar" draggable="false" style="display: none;" />
       </div>
 
       <div class="controls">

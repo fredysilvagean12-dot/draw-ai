@@ -2,6 +2,17 @@
 
 Todas las versiones destacadas de Draw AI se documentan aquí.
 
+## [1.2.4] — 2026-12-07
+
+### Arreglos visuales y barras del sistema
+
+- **Barras del sistema Android fijas**:
+  - `android/app/src/main/res/values/styles.xml`: se agregaron `android:windowOptOutEdgeToEdgeEnforcement` (`true`), `android:statusBarColor` (`#5B3CC4`), `android:navigationBarColor` (`#FFFFFF`) y `android:windowLightNavigationBar` (`true`) en `AppTheme`, `AppTheme.NoActionBar` y `AppTheme.NoActionBarLaunch`.
+  - `MainActivity.java`: se añadió `WindowCompat.setDecorFitsSystemWindows(getWindow(), true)` después de `super.onCreate(savedInstanceState)` para evitar invasión de la barra de estado superior y de los botones de navegación inferiores.
+- **Visor AR sin botón Play ni recuadro gris**:
+  - `<video id="camera">` permanece oculto (`display: none`) mientras la cámara está apagada y pasa a `display: block` al iniciar la cámara, eliminando el icono negro de Play de Android WebView.
+  - `assets/preview-chica.jpg` se muestra en un `<img id="arPreview">` dedicado al 100% (`width: 100%; height: 100%; object-fit: cover;`) sin borde punteado ni fondo gris, y desaparece por completo al tocar "Iniciar cámara", elegir una plantilla SVG o subir una imagen.
+
 ## [1.2.3] — 2026-12-07
 
 ### Limpieza de interfaz

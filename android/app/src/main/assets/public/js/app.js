@@ -232,13 +232,23 @@
     overlay.style.transform = 'translate(calc(-50% + ' + o.x + 'px), calc(-50% + ' + o.y + 'px)) scale(' + o.zoom + ')';
   }
 
+  function hideARPreview() {
+    var preview = $('arPreview');
+    if (preview) {
+      preview.style.display = 'none';
+      if (preview.parentNode) preview.parentNode.removeChild(preview);
+    }
+  }
+
   function setOverlaySrc(src) {
+    hideARPreview();
     var overlay = $('overlay');
     state.overlay.src = src;
     if (overlay) { overlay.src = src; overlay.style.display = 'block'; }
   }
 
   async function startCamera() {
+    hideARPreview();
     try {
       if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
         setARStatus('Cámara no disponible en este dispositivo.');
@@ -262,12 +272,14 @@
         video.srcObject = stream;
         video.setAttribute('playsinline', 'true');
         video.muted = true;
+        video.style.display = 'block';
         try { await video.play(); } catch (e) { /* autoplay bloqueado; sigue */ }
       }
       state.videoTrack = stream.getVideoTracks()[0] || null;
       setARStatus('Cámara trasera activa. Arrastra la imagen y ajusta opacidad.');
     } catch (e) {
       console.error('[DrawAI] startCamera', e);
+      stopCamera();
       setARStatus('No se pudo abrir la cámara. Revisa el permiso CAMERA.');
     }
   }
@@ -281,7 +293,10 @@
       state.stream = null; state.videoTrack = null;
     }
     var video = $('camera');
-    if (video) { try { video.srcObject = null; } catch (_) {} }
+    if (video) {
+      video.style.display = 'none';
+      try { video.srcObject = null; } catch (_) {}
+    }
   }
 
   async function setTorch(on) {
