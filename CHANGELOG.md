@@ -2,6 +2,15 @@
 
 Todas las versiones destacadas de Draw AI se documentan aquí.
 
+## [1.2.1] — 2026-12-07
+
+### Corrección crítica: cierre inmediato al iniciar (ClassNotFoundException)
+
+- **Coherencia de paquete**: `MainActivity.java` se movió del paquete `com.drawai.app` a `com.fredysilva.drawai` para coincidir exactamente con el `namespace` y `applicationId` de `android/app/build.gradle`. Esto elimina el `ClassNotFoundException` que causaba el cierre inmediato al abrir la app en Android 10+.
+- `strings.xml`: `package_name` y `custom_url_scheme` actualizados a `com.fredysilva.drawai`.
+- `capacitor.config.json` (raíz y assets): `appId` actualizado a `com.fredysilva.drawai`.
+- `AndroidManifest.xml`: `android:name=".MainActivity"` resuelve correctamente a `com.fredysilva.drawai.MainActivity` gracias al `namespace` consistente.
+
 ## [1.2.0] — 2026-12-07
 
 ### Firma digital de producción (release)
