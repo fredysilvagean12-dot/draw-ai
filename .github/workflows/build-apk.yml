@@ -18,10 +18,6 @@ jobs:
     name: Build app-debug.apk + app-release.aab firmado
     runs-on: ubuntu-latest
 
-    defaults:
-      run:
-        working-directory: android
-
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -62,6 +58,7 @@ jobs:
       - name: Decodificar keystore desde KEYSTORE_BASE64
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+        working-directory: android
         run: |
           printf '%s' "$KEYSTORE_BASE64" | tr -d ' \n\r\t' | base64 --decode > drawai-release.jks
           test -s drawai-release.jks || { echo "ERROR: drawai-release.jks vacío. Revisa el secreto KEYSTORE_BASE64."; exit 1; }
@@ -71,6 +68,7 @@ jobs:
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
           STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
+        working-directory: android
         run: |
           test -n "$KEY_ALIAS" && test -n "$KEY_PASSWORD" && test -n "$STORE_PASSWORD" \
             || { echo "ERROR: faltan secretos KEY_ALIAS / KEY_PASSWORD / STORE_PASSWORD."; exit 1; }
@@ -86,12 +84,11 @@ jobs:
 
       - name: Limpiar credenciales temporales
         if: always()
+        working-directory: android
         run: rm -f drawai-release.jks key.properties
 
       - name: Rename output to app-debug.apk
-        run: |
-          ls -la android/app/build/outputs/apk/debug/
-          cp android/app/build/outputs/apk/debug/app-debug.apk app-debug.apk
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk app-debug.apk
 
       - name: Upload app-debug.apk artifact
         uses: actions/upload-artifact@v4
