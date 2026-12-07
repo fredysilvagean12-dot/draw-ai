@@ -31,7 +31,8 @@ android {
                 keyAlias = keystoreProperties['keyAlias']
                 keyPassword = keystoreProperties['keyPassword']
                 storePassword = keystoreProperties['storePassword']
-                storeFile = keystoreProperties['storeFile']?.let { rootProject.file(it) }
+                def storeFilePath = keystoreProperties['storeFile']
+                storeFile = storeFilePath ? rootProject.file(storeFilePath) : null
             }
         }
     }
