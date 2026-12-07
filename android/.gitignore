@@ -90,12 +90,12 @@ lint/tmp/
 *.hprof
 
 # Cordova plugins for Capacitor
-capacitor-cordova-android-plugins
+# capacitor-cordova-android-plugins  ← se sube al repo (necesario para el build)
 
 # Copied web assets
 app/src/main/assets/public
 
 # Generated Config files
-app/src/main/assets/capacitor.config.json
-app/src/main/assets/capacitor.plugins.json
+# app/src/main/assets/capacitor.config.json  ← se sube al repo
+# app/src/main/assets/capacitor.plugins.json  ← se sube al repo
 app/src/main/res/xml/config.xml
