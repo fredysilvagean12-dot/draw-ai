@@ -2,6 +2,20 @@
 
 Todas las versiones destacadas de Draw AI se documentan aquí.
 
+## [1.2.0] — 2026-12-07
+
+### Firma digital de producción (release)
+
+- **applicationId único**: cambiado de `com.drawai.app` a `com.fredysilva.drawai` en `android/app/build.gradle` para evitar conflictos en Google Play Store.
+- **signingConfigs release**: configurado en `android/app/build.gradle` para leer `key.properties` (sin contraseñas en texto plano). Si `key.properties` no existe, el release compila sin firmar.
+- **Secretos de GitHub configurados** (nunca se suben al repositorio):
+  - `KEYSTORE_BASE64`: keystore `.jks` de BlueSky codificado en Base64.
+  - `KEY_ALIAS`: `bluesky`.
+  - `KEY_PASSWORD` y `STORE_PASSWORD`: contraseñas de la clave y del keystore.
+- **Workflow de GitHub Actions** (`.github/workflows/build-apk.yml`): decodifica el keystore desde `KEYSTORE_BASE64`, crea `key.properties` temporal, compila `assembleDebug` + `bundleRelease` firmado, y sube ambos artefactos:
+  - `app-debug.apk` → instalación directa.
+  - `app-release.aab` → listo para Google Play Store.
+
 ## [1.1.0] — 2026-12-07
 
 ### Mejoras visuales y de compatibilidad
