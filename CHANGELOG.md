@@ -2,6 +2,13 @@
 
 Todas las versiones destacadas de Draw AI se documentan aquí.
 
+## [1.2.2] — 2026-12-07
+
+### Ajuste visual: plantilla SVG "Flor"
+
+- **Grosor de trazo unificado**: las dos hojas de la Flor se cambiaron de `stroke-width="3"` a `stroke-width="4"` para coincidir exactamente con el estilo de línea morada (`#7C4DFF`) y grosor de trazo de Estrella, Corazón y Gato.
+- **Sincronización de assets**: `android/app/src/main/assets/public/` sincronizado con `www/` y desbloqueado en `.gitignore` para que los archivos estén disponibles en el repositorio.
+
 ## [1.2.1] — 2026-12-07
 
 ### Corrección crítica: cierre inmediato al iniciar (ClassNotFoundException)

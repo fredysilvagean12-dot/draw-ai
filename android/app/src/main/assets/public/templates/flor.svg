@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <rect width="120" height="120" fill="none"/>
+  <!-- Tallo -->
+  <path d="M60 108 L60 78" fill="none" stroke="#7C4DFF" stroke-width="4" stroke-linecap="round"/>
+  <!-- Hoja izquierda -->
+  <path d="M60 84 L45 94 L60 94 Z" fill="none" stroke="#7C4DFF" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Hoja derecha -->
+  <path d="M60 84 L75 94 L60 94 Z" fill="none" stroke="#7C4DFF" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Centro de la flor -->
+  <circle cx="60" cy="44" r="7" fill="none" stroke="#7C4DFF" stroke-width="4"/>
+  <!-- Pétalos (6) -->
+  <path d="M60 30 C 50 22, 70 22, 60 30 Z" fill="none" stroke="#7C4DFF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M60 58 C 50 66, 70 66, 60 58 Z" fill="none" stroke="#7C4DFF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M37 44 C 27 38, 27 50, 37 44 Z" fill="none" stroke="#7C4DFF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M83 44 C 93 38, 93 50, 83 44 Z" fill="none" stroke="#7C4DFF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M46 34 C 38 30, 46 24, 46 34 Z" fill="none" stroke="#7C4DFF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M74 54 C 82 58, 74 64, 74 54 Z" fill="none" stroke="#7C4DFF" stroke-width="4" stroke-linecap="round"/>
+</svg>

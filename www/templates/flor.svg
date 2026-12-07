@@ -3,9 +3,9 @@
   <!-- Tallo -->
   <path d="M60 108 L60 78" fill="none" stroke="#7C4DFF" stroke-width="4" stroke-linecap="round"/>
   <!-- Hoja izquierda -->
-  <path d="M60 84 L45 94 L60 94 Z" fill="none" stroke="#7C4DFF" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M60 84 L45 94 L60 94 Z" fill="none" stroke="#7C4DFF" stroke-width="4" stroke-linejoin="round"/>
   <!-- Hoja derecha -->
-  <path d="M60 84 L75 94 L60 94 Z" fill="none" stroke="#7C4DFF" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M60 84 L75 94 L60 94 Z" fill="none" stroke="#7C4DFF" stroke-width="4" stroke-linejoin="round"/>
   <!-- Centro de la flor -->
   <circle cx="60" cy="44" r="7" fill="none" stroke="#7C4DFF" stroke-width="4"/>
   <!-- Pétalos (6) -->
